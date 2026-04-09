@@ -1,0 +1,16 @@
+{
+  "best_model": "SVC (optimised)",
+  "accuracy": 0.9974,
+  "f1_score": 0.9973,
+  "precision": 0.9972,
+  "recall": 0.9974,
+  "tfidf_params": {
+    "max_features": 15000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.9
+  }
+}
